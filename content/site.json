@@ -48,6 +48,14 @@
         "linkTexto": "Disponível",
         "linkHref": "https://github.com/MpCubbi/Arvore_de_profissoes",
         "disponivel": true
+      },
+      {
+        "linkTexto": "Disponível",
+        "disponivel": true,
+        "linkHref": "https://github.com/MpCubbi/mundosenai",
+        "titulo": "Mundo SENAI",
+        "resumo": "O Mundo SENAI é um evento anual e gratuito do Serviço Nacional de Aprendizagem Industrial que abre as portas das unidades e ambientes virtuais para apresentar cursos, profissões, tecnologia e oportunidades de carreira na indústria.",
+        "aprendizado": "A experiência permitiu aplicar conhecimentos de uma área técnica em uma situação real, na qual o resultado do trabalho precisava funcionar, ser compreendido e proporcionar uma interação satisfatória para outras pessoas.\n\nTambém reforçou a importância de desenvolver habilidades que vão além do conhecimento técnico, como comunicação, autonomia, resolução de problemas e colaboração."
       }
     ]
   },

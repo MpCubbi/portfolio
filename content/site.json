@@ -43,35 +43,11 @@
       },
       {
         "titulo": "Árvore das Profissões",
-        "resumo": "Mapeei caminhos dentro da tecnologia e entendi onde a cibersegurança se encaixa no meu futuro.",
-        "aprendizado": "Aprendi a pesquisar possibilidades de carreira e a relacionar a cibersegurança com diferentes áreas da tecnologia.",
-        "linkTexto": "Não disponível",
-        "linkHref": "",
-        "disponivel": false
-      },
-      {
-        "titulo": "Âncoras de Carreira",
-        "resumo": "Descobri quais valores realmente guiam minhas escolhas profissionais, além do que parece óbvio.",
-        "aprendizado": "Aprendi a reconhecer os valores que influenciam minhas escolhas e a conectá-los ao meu futuro profissional.",
-        "linkTexto": "Não disponível",
-        "linkHref": "",
-        "disponivel": false
-      },
-      {
-        "titulo": "Manifesto",
-        "resumo": "Coloquei no papel o que defendo como profissional e como pessoa, sem enfeites.",
-        "aprendizado": "Aprendi a transformar valores e objetivos em um texto objetivo, com posicionamento e responsabilidade.",
-        "linkTexto": "Não disponível",
-        "linkHref": "",
-        "disponivel": false
-      },
-      {
+        "resumo": "O projeto consiste no desenvolvimento de uma árvore genealógica que relaciona os integrantes de uma família às suas respectivas profissões e ocupações.",
+        "aprendizado": "O desenvolvimento deste projeto permitiu organizar informações sobre a estrutura familiar e as diferentes ocupações profissionais presentes entre seus integrantes.\n\nA representação também possibilita observar as diferenças entre as gerações, apresentando trajetórias profissionais distintas dentro de uma mesma família.",
         "linkTexto": "Disponível",
-        "disponivel": true,
-        "linkHref": "https://github.com/MpCubbi/mundosenai",
-        "titulo": "Mundo SENAI",
-        "resumo": "  O Mundo SENAI é um evento anual e gratuito promovido pelo Serviço Nacional de Aprendizagem Industrial (SENAI) que abre as portas de escolas, faculdades e laboratórios para aproximar a comunidade da educação profissional, da inovação e do mercado de trabalho industrial.\n  Nele, alunos de todo o ensino médio se juntam para desenvolver um projeto tecnológico com o objetivo de apresentá-lo para diferentes escolas e faculdades da região, todos os projetos são relacionados com o conteúdo de curso.",
-        "aprendizado": "Durante o trabalho, desenvolvi a articulação da fala, desenvolvimento WEB, vibe coding e trabalho em equipe."
+        "linkHref": "https://github.com/MpCubbi/Arvore_de_profissoes",
+        "disponivel": true
       }
     ]
   },
@@ -123,7 +99,7 @@
         "nome": "Word",
         "status": "primeiro contato",
         "descricao": "Formatação de textos e preparação de documentos.",
-        "nivel": 22
+        "nivel": 2
       },
       {
         "icone": "vscode",

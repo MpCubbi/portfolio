@@ -38,7 +38,7 @@
         "resumo": "Transformei minha identidade pessoal em uma composição visual, contando uma história em uma única imagem.",
         "aprendizado": "Aprendi a tomar decisões de cor, imagem e hierarquia para comunicar uma ideia de forma visual e intencional.",
         "linkTexto": "Disponível",
-        "linkHref": "assets/uploads/tracklist-albúm-senai.png",
+        "linkHref": "https://github.com/MpCubbi/Capa_do_album",
         "disponivel": true
       },
       {
@@ -56,6 +56,14 @@
         "titulo": "Mundo SENAI",
         "resumo": "O Mundo SENAI é um evento anual e gratuito do Serviço Nacional de Aprendizagem Industrial que abre as portas das unidades e ambientes virtuais para apresentar cursos, profissões, tecnologia e oportunidades de carreira na indústria.",
         "aprendizado": "A experiência permitiu aplicar conhecimentos de uma área técnica em uma situação real, na qual o resultado do trabalho precisava funcionar, ser compreendido e proporcionar uma interação satisfatória para outras pessoas.\n\nTambém reforçou a importância de desenvolver habilidades que vão além do conhecimento técnico, como comunicação, autonomia, resolução de problemas e colaboração."
+      },
+      {
+        "linkTexto": "Disponível",
+        "disponivel": true,
+        "linkHref": "https://github.com/MpCubbi/Janela_de_Johari",
+        "titulo": "Janela de Johari",
+        "resumo": "A Janela de Johari é uma ferramenta de autoconhecimento e comunicação que divide a personalidade em quatro áreas com base no que você e os outros sabem sobre você: o Eu Aberto (conhecido por todos), o Eu Cego (percebido pelos outros, mas não por você), o Eu Oculto (sabido apenas por você e mantido em segredo) e o Eu Desconhecido (ignorado por ambos). ",
+        "aprendizado": "Ao realizar essa atividade, percebi que nem sempre conhecemos completamente a nós mesmos. Muitas vezes, temos uma percepção sobre nossa personalidade, mas as pessoas ao nosso redor podem identificar características que não conseguimos enxergar."
       }
     ]
   },
